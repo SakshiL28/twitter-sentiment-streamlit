@@ -7,7 +7,7 @@ import plotly.graph_objects as go
 from wordcloud import WordCloud, STOPWORDS
 import matplotlib.pyplot as plt
 
-DATA_URL = "F:\\data anaylsis\\Streamlit Dev\\Tweets.csv"
+DATA_URL = "Tweets.csv"
 
 st.title("Sentiment Analysis of Tweets about US Airlines")
 st.sidebar.title("Sentiment Analysis of Tweets")
